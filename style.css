@@ -1,0 +1,119 @@
+/* form {
+	display: flex;
+	flex-direction: column;
+	width: 30%;
+} */
+
+/* Основной контейнер */
+.form-container {
+	max-width: 400px;
+	margin: 50px auto;
+	padding: 30px;
+	background-color: #ffffff;
+	border-radius: 12px;
+	box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+	font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+	animation: feedbackStartAnim 1s;
+}
+
+/* Заголовок */
+h1 {
+	text-align: center;
+	color: #333;
+	margin-bottom: 25px;
+	font-size: 24px;
+}
+
+/* Стили для формы и меток */
+form {
+	display: flex;
+	flex-direction: column;
+}
+
+label {
+	margin-bottom: 8px;
+	font-weight: 600;
+	color: #555;
+}
+
+/* Инпуты и текстовое поле */
+input,
+textarea {
+	padding: 12px;
+	margin-bottom: 20px;
+	border: 1px solid #ddd;
+	border-radius: 8px;
+	font-size: 16px;
+	transition: border-color 0.3s ease;
+}
+
+input:focus,
+textarea:focus {
+	outline: none;
+	border-color: #4a90e2;
+	box-shadow: 0 0 0 2px rgba(74, 144, 226, 0.2);
+}
+
+/* Кнопки */
+button {
+	padding: 12px;
+	margin-bottom: 10px;
+	border: none;
+	border-radius: 8px;
+	font-size: 16px;
+	font-weight: 600;
+	cursor: pointer;
+	transition:
+		transform 0.1s,
+		opacity 0.3s;
+}
+
+button:active {
+	transform: scale(0.98);
+}
+
+/* Кнопка "Почта" */
+#post {
+	background-color: #4a90e2;
+	color: white;
+}
+
+#post:hover {
+	background-color: #357abd;
+}
+
+/* Кнопка "Телеграм" */
+#tg {
+	background-color: #0088cc;
+	color: white;
+	vertical-align: text-top;
+}
+
+#tg:hover {
+	background-color: #0077b5;
+}
+
+/* Адаптивность для мобилок */
+@media (max-width: 480px) {
+	.form-container {
+		margin: 20px;
+		padding: 20px;
+	}
+}
+
+@keyframes feedbackStartAnim {
+	0% {
+		transform: translateY(-350px) scaleY(0) scaleX(50%);
+	}
+}
+
+#tg {
+	position: relative;
+	img {
+		height: 30px;
+		width: 30px;
+		position: absolute;
+		align-self: center;
+		right: 50px;
+	}
+}
